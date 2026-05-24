@@ -1,0 +1,37 @@
+{
+  "users": [
+    {
+      "user_id": "user_alex",
+      "name": "Alex",
+      "email": "alex@example.com",
+      "region": "US",
+      "membership_tier": "Gold",
+      "points_balance": 8500,
+      "category_preferences": ["travel", "dining"],
+      "redemption_history": ["rwd_flight_upgrade", "rwd_hotel_night"],
+      "joined_months_ago": 18
+    },
+    {
+      "user_id": "user_maria",
+      "name": "Maria",
+      "email": "maria@example.com",
+      "region": "EU",
+      "membership_tier": "Platinum",
+      "points_balance": 24000,
+      "category_preferences": ["shopping", "entertainment"],
+      "redemption_history": [],
+      "joined_months_ago": 36
+    },
+    {
+      "user_id": "user_jordan",
+      "name": "Jordan",
+      "email": "jordan@example.com",
+      "region": "US",
+      "membership_tier": "Silver",
+      "points_balance": 1200,
+      "category_preferences": ["dining", "shopping"],
+      "redemption_history": ["rwd_coffee_voucher"],
+      "joined_months_ago": 6
+    }
+  ]
+}

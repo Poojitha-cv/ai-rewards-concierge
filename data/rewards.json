@@ -1,0 +1,108 @@
+{
+  "rewards": [
+    {
+      "reward_id": "rwd_flight_upgrade",
+      "name": "Business Class Upgrade",
+      "description": "One-way upgrade to business class on partner airlines.",
+      "category": "travel",
+      "points_required": 7500,
+      "region_availability": ["US", "EU"],
+      "eligible_tiers": ["Gold", "Platinum"],
+      "stock": 10,
+      "expiry_date": "2026-12-31",
+      "popularity_score": 0.92,
+      "partner": "Delta Airlines"
+    },
+    {
+      "reward_id": "rwd_hotel_night",
+      "name": "Luxury Hotel Night",
+      "description": "One free night at a 5-star partner hotel.",
+      "category": "travel",
+      "points_required": 6000,
+      "region_availability": ["US", "EU", "IN"],
+      "eligible_tiers": ["Gold", "Platinum"],
+      "stock": 5,
+      "expiry_date": "2026-11-30",
+      "popularity_score": 0.85,
+      "partner": "Marriott Bonvoy"
+    },
+    {
+      "reward_id": "rwd_spa_day",
+      "name": "Spa Day Pass",
+      "description": "Full day access to luxury spa facilities.",
+      "category": "entertainment",
+      "points_required": 3000,
+      "region_availability": ["US", "EU"],
+      "eligible_tiers": ["Silver", "Gold", "Platinum"],
+      "stock": 20,
+      "expiry_date": null,
+      "popularity_score": 0.70,
+      "partner": "Relaxia Wellness"
+    },
+    {
+      "reward_id": "rwd_coffee_voucher",
+      "name": "Coffee Voucher Pack",
+      "description": "10 free drinks at partner coffee shops.",
+      "category": "dining",
+      "points_required": 800,
+      "region_availability": ["*"],
+      "eligible_tiers": ["Silver", "Gold", "Platinum"],
+      "stock": -1,
+      "expiry_date": "2026-09-30",
+      "popularity_score": 0.60,
+      "partner": "Starbucks"
+    },
+    {
+      "reward_id": "rwd_amazon_gift",
+      "name": "$50 Amazon Gift Card",
+      "description": "Redeemable on Amazon US only.",
+      "category": "shopping",
+      "points_required": 2000,
+      "region_availability": ["US"],
+      "eligible_tiers": ["Silver", "Gold", "Platinum"],
+      "stock": 50,
+      "expiry_date": null,
+      "popularity_score": 0.78,
+      "partner": "Amazon"
+    },
+    {
+      "reward_id": "rwd_eu_shopping",
+      "name": "European Fashion Voucher",
+      "description": "€100 voucher at top European fashion brands.",
+      "category": "shopping",
+      "points_required": 4000,
+      "region_availability": ["EU"],
+      "eligible_tiers": ["Gold", "Platinum"],
+      "stock": 15,
+      "expiry_date": "2026-12-01",
+      "popularity_score": 0.74,
+      "partner": "Zalando"
+    },
+    {
+      "reward_id": "rwd_platinum_dining",
+      "name": "Michelin Star Dining Experience",
+      "description": "Dinner for two at a Michelin-starred restaurant.",
+      "category": "dining",
+      "points_required": 12000,
+      "region_availability": ["US", "EU"],
+      "eligible_tiers": ["Platinum"],
+      "stock": 3,
+      "expiry_date": "2026-10-31",
+      "popularity_score": 0.95,
+      "partner": "OpenTable Elite"
+    },
+    {
+      "reward_id": "rwd_movie_bundle",
+      "name": "Streaming + Cinema Bundle",
+      "description": "3-month streaming pass + 4 cinema tickets.",
+      "category": "entertainment",
+      "points_required": 1500,
+      "region_availability": ["*"],
+      "eligible_tiers": ["Silver", "Gold", "Platinum"],
+      "stock": 100,
+      "expiry_date": null,
+      "popularity_score": 0.65,
+      "partner": "PVR & Netflix"
+    }
+  ]
+}
