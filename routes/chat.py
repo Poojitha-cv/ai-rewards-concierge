@@ -3,7 +3,7 @@ from models.api_models import ChatRequest, RecommendationRequest
 from services.intent_service import parse_message
 from services.context_manager import apply_context_patch, get_or_create_session
 from services.redemption_service import execute_redemption, get_live_balance
-from services.claude_service import (
+from services.llm_service import (
     get_greeting_message,
     get_browse_message,
     get_reject_message,

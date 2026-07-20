@@ -1,0 +1,84 @@
+{
+  "cards": [
+    {
+      "card_id": "sbi_cashback",
+      "card_name": "SBI Cashback Card",
+      "issuer": "SBI",
+      "annual_fee": 999,
+      "cashback_rates": {
+        "groceries": 0.01,
+        "fuel": 0.01,
+        "dining": 0.01,
+        "shopping": 0.05,
+        "travel": 0.01,
+        "entertainment": 0.01,
+        "utilities": 0.01
+      },
+      "notes": "5% on online shopping, 1% on most other categories. Simplified from published rate structure — real card has monthly caps and category exclusions."
+    },
+    {
+      "card_id": "hdfc_millennia",
+      "card_name": "HDFC Millennia Card",
+      "issuer": "HDFC",
+      "annual_fee": 1000,
+      "cashback_rates": {
+        "groceries": 0.01,
+        "fuel": 0.01,
+        "dining": 0.05,
+        "shopping": 0.05,
+        "travel": 0.01,
+        "entertainment": 0.05,
+        "utilities": 0.01
+      },
+      "notes": "5% cashback on popular online categories including dining, shopping, entertainment. Simplified."
+    },
+    {
+      "card_id": "axis_ace",
+      "card_name": "Axis Ace Card",
+      "issuer": "Axis Bank",
+      "annual_fee": 499,
+      "cashback_rates": {
+        "groceries": 0.02,
+        "fuel": 0.02,
+        "dining": 0.04,
+        "shopping": 0.02,
+        "travel": 0.02,
+        "entertainment": 0.04,
+        "utilities": 0.04
+      },
+      "notes": "4% on bill payments and select categories via UPI/wallet, 2% elsewhere. Simplified."
+    },
+    {
+      "card_id": "amazon_pay_icici",
+      "card_name": "Amazon Pay ICICI Card",
+      "issuer": "ICICI",
+      "annual_fee": 0,
+      "cashback_rates": {
+        "groceries": 0.02,
+        "fuel": 0.01,
+        "dining": 0.01,
+        "shopping": 0.05,
+        "travel": 0.01,
+        "entertainment": 0.01,
+        "utilities": 0.01
+      },
+      "notes": "5% cashback on Amazon purchases, 2% on partner merchants, 1% elsewhere. No annual fee. Simplified."
+    },
+    {
+      "card_id": "hsbc_cashback",
+      "card_name": "HSBC Cashback Card",
+      "issuer": "HSBC",
+      "annual_fee": 999,
+      "cashback_rates": {
+        "groceries": 0.015,
+        "fuel": 0.015,
+        "dining": 0.015,
+        "shopping": 0.015,
+        "travel": 0.015,
+        "entertainment": 0.015,
+        "utilities": 0.015
+      },
+      "notes": "Flat 1.5% cashback on all spends, no category restrictions. Simplified."
+    }
+  ]
+}

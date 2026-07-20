@@ -15,13 +15,14 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# ── Route registration (add as each module is built) ──────────
-from routes import profile, recommendations, redeem, chat
+from routes import profile, recommendations, redeem, chat, cards, optimizer
 
 app.include_router(profile.router,         prefix="/profile",         tags=["Profile"])
 app.include_router(recommendations.router, prefix="/recommendations", tags=["Recommendations"])
 app.include_router(redeem.router,          prefix="/redeem",          tags=["Redeem"])
 app.include_router(chat.router,            prefix="/chat",            tags=["Chat"])
+app.include_router(cards.router,           prefix="/cards",           tags=["Cards"])
+app.include_router(optimizer.router,       prefix="/optimize",        tags=["Optimizer"])
 
 
 @app.get("/health")
